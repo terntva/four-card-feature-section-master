@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", sans-serif;
+    font-size: 15px;
+    height: 100vh;
+    text-align: center;
+}
+
+.main-page {
+    background-color: hsl(0, 0%, 100%);
+}
+
+.slog {
+    font-size: 30px;
+    font-weight: 200;
+    color: hsl(234, 12%, 34%);
+}
+
+.title {
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.text {
+    color: hsl(234, 12%, 34%);
+    font-weight: 400;
+    margin-left: 300px;
+    width: 500px;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    padding: 0px;
+}
+
+.card-sup, .card-team, .card-karma, .card-calc{
+    border-radius: 10px;
+    width: 350px;
+    margin: 15px;
+    padding: 30px;
+    box-shadow: 4px 4px 11px 0px rgba(34, 60, 80, 0.10);
+}
+
+.cards h3 {
+    color: hsl(234, 12%, 34%);
+    margin-bottom: 10px;
+
+}
+
+.cards p {
+    color: hsl(212, 6%, 44%);
+    margin-bottom: 30px;
+}
+
+.cards img{
+    margin-left: 220px;
+    margin-bottom: 20px;
+}
+
+.card-sup{
+    border-top: solid 5px  hsl(180, 62%, 55%);
+}
+
+.card-team{
+    border-top: solid 5px hsl(0, 78%, 62%);
+}
+
+.card-karma{
+    border-top: solid 5px  hsl(34, 97%, 64%);
+}
+
+.card-calc{
+    border-top: solid 5px  hsl(212, 86%, 64%);
+}
+
+@media (max-width: 760px){
+    body{
+        height: 120vh;
+    }
+
+    .cards{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .text{
+        margin-right: 300px;
+    }
+}
